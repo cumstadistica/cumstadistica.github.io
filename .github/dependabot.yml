@@ -12,12 +12,3 @@ updates:
         patterns:
           - "*"
 
-  # Dependencias npm
-  - package-ecosystem: npm
-    directory: /
-    schedule:
-      interval: weekly
-    groups:
-      npm:
-        patterns:
-          - "*"
