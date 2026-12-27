@@ -11,3 +11,7 @@ tags:
 
 
 {{< youtube id="fShwCItXQms" >}}
+
+Y Charlie Kirk si fuese un maestro...
+
+{{< video src="/videos/jose_kirk.mp4" >}}
