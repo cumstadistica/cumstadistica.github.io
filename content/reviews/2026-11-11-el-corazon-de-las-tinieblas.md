@@ -12,7 +12,7 @@ tags:
 nota: 8.3
 ---
 
-![Corazon Tinieblas](/reviews/corazon-tinieblas.webp)
+![Portada de Corazón de las Tinieblas](/reviews/corazon-tinieblas.webp)
 
 Este es el libro en el que se inspiraron para hacer la película de Apocalypse Now, que no me he visto. Digo inspirado porque no es la misma historia y solo han conservado el “concepto”. La novela se desarrolla en el congo colonial, mientras que la película es sobre la guerra de Vietnam.
 
