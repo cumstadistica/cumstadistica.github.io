@@ -1,5 +1,5 @@
 ---
-title: Estructura de la Asamblea General Ordinaria de Cumstadística
+title: Gala Cumstatera
 date: 2025-12-26
 author:
   - "c"
@@ -13,6 +13,14 @@ tags:
 > Lugar: Kalmachicha | Las Delicias
 > Fecha: 26 Diciembre
 > Hora: Almuerzo 14:30 | Asamblea 16:00
+
+## Galas Pasadas
+
+I Gala Cumstatera (2024)
+
+II Gala Cumstatera (2025)
+
+[III Gala Cumstatera (2026)](/archivo/gala_cumstatera/2026_gala_cumstatera)
 
 ## Apertura y formalidades
 
