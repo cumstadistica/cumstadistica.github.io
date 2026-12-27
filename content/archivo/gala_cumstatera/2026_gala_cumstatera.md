@@ -32,11 +32,15 @@ build:
 
 {{< video src="/archivo/gala_cumstatera/2026/regalo_j_2.mp4" >}}
 
+![Regalo J](/archivo/gala_cumstatera/2026/regalo_j.webp)
+
 ### Regalo de U
 
 {{< video src="/archivo/gala_cumstatera/2026/regalo_u_1.mp4" >}}
 
 {{< video src="/archivo/gala_cumstatera/2026/regalo_u_2.mp4" >}}
+
+![Regalo U](/archivo/gala_cumstatera/2026/regalo_u.webp)
 
 ### Regalo de C
 
