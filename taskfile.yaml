@@ -1,10 +1,8 @@
 version: '3'
 
 vars:
-  TASK:
-    sh: command -v task || command -v go-task
-  PYTHON: .venv/bin/python
-  PREK: .venv/bin/prek
+  PYTHON: '{{if eq (OS) "windows"}}.venv/Scripts/python.exe{{else}}.venv/bin/python{{end}}'
+  PREK: '{{if eq (OS) "windows"}}.venv/Scripts/prek.exe{{else}}.venv/bin/prek{{end}}'
 
 env:
   PREK_HOME: .venv/prek-cache
@@ -13,7 +11,7 @@ tasks:
   default:
     desc: List available tasks
     cmds:
-      - '{{.TASK}} --list'
+      - task --list
 
   build:
     desc: Build the Hugo site
@@ -35,9 +33,9 @@ tasks:
   python:venv:
     desc: Create the Python virtual environment if needed
     cmds:
-      - test -x {{.PYTHON}} || python3 -m venv .venv
+      - python -m venv .venv
     status:
-      - test -x {{.PYTHON}}
+      - '{{.PYTHON}} -c "import sys"'
 
   python:install:
     desc: Install Python dependencies into the virtual environment
@@ -46,7 +44,7 @@ tasks:
     cmds:
       - '{{.PYTHON}} -m pip install -r requirements.txt'
     status:
-      - test -x {{.PREK}}
+      - '{{.PREK}} --version'
 
   check:links:
     desc: Check internal links in the generated site
@@ -90,7 +88,7 @@ tasks:
     deps:
       - python:install
     cmds:
-      - timeout 10m {{.PREK}} run --all-files --stage manual hugo-build-for-lychee-full lychee-full
+      - '{{.PREK}} run --all-files --stage manual hugo-build-for-lychee-full lychee-full'
 
   check:
     desc: Build the site and check internal links
@@ -161,8 +159,10 @@ tasks:
 
   images:webp:
     desc: Convert PNG/JPG images to WebP; pass files after --
+    deps:
+      - python:venv
     cmds:
-      - scripts/image-to-webp.sh {{.CLI_ARGS}}
+      - '{{.PYTHON}} scripts/image-to-webp.py {{.CLI_ARGS}}'
 
   update-mods:
     desc: Update git submodules

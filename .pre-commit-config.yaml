@@ -3,8 +3,8 @@ repos:
     hooks:
       - id: raster-to-webp
         name: Convert PNG/JPG to WebP
-        entry: scripts/image-to-webp.sh
-        language: script
+        entry: python scripts/image-to-webp.py
+        language: system
         files: \.(png|jpg|jpeg|JPG|JPEG)$
         pass_filenames: true
       - id: check-date-match
