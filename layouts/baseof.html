@@ -24,10 +24,9 @@
     {{ end }}
 
     {{ partials.Include "site-style.html" . }}
-    {{ partials.Include "site-scripts.html" . }}
 
     {{ block "favicon" . }}
-      {{ partials.IncludeCached "site-favicon.html" . }}
+      <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
     {{ end }}
 
     {{ if .OutputFormats.Get "RSS" }}
@@ -58,6 +57,10 @@
     <main class="pb7" role="main">
       {{ block "main" . }}{{ end }}
     </main>
-    {{ block "footer" . }}{{ partials.IncludeCached "site-footer.html" . }}{{ end }}
+    {{ block "footer" . }}
+      <footer class="site-footer tc pv3 ph3">
+        <p>{{ .Site.Title }} · {{ now.Year }}</p>
+      </footer>
+    {{ end }}
   </body>
 </html>

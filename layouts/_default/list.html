@@ -1,9 +1,9 @@
 {{ define "main" }}
-  {{ $paginator := .Paginate .Pages }}
+  {{ $paginator := .Paginate .Pages 5 }}
   <div class="content-shell listing-page">
     <header class="listing-hero"><p class="page-kicker">Archivo Cumstadístico · {{ $paginator.TotalNumberOfElements }} piezas</p><h1>{{ .Title }}</h1>{{ with .Description }}<p class="listing-description">{{ . }}</p>{{ end }}{{ if and (eq $paginator.PageNumber 1) .Content }}<div class="listing-intro">{{ .Content }}</div>{{ end }}</header>
     {{ if gt $paginator.TotalNumberOfElements 0 }}
-      <section class="post-grid" aria-label="Publicaciones de {{ .Title }}">{{ range $paginator.Pages }}{{ .Render "summary-with-image" }}{{ end }}</section>
+      <section class="post-stream" aria-label="Publicaciones de {{ .Title }}">{{ range $paginator.Pages }}{{ partial "full-post.html" (dict "Context" . "IsSingle" false) }}{{ end }}</section>
       <nav class="pagination-wrap" aria-label="Paginación">{{ template "_internal/pagination.html" . }}</nav>
     {{ else }}<div class="empty-state"><strong>Aún no hay publicaciones.</strong><p>Vuelve pronto; seguro que alguien está preparando una barbaridad.</p></div>{{ end }}
   </div>

@@ -1,12 +1,14 @@
 ---
 title: El Corazón de las Tinieblas
+date: "2026-11-11T00:00:00Z"
 author:
   - "u"
 tags:
   - "libro"
   - "apocalypse now"
   - "vietnam"
-
+  - "historia"
+  - "pelicula"
 nota: 8.3
 ---
 

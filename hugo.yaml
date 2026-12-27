@@ -69,6 +69,7 @@ params:
       - "custom.css"
       - "interactions.css"
       - "sitewide.css"
+      - "rough.css"
     social:
       twitter:
         profile: true

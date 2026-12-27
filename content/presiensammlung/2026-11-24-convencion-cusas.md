@@ -1,6 +1,6 @@
 ---
 title: "Convencion de Cusas N*zis"
-date: "2026-07-04T00:00:00Z"
+date: "2026-11-24T00:00:00Z"
 author:
   - u
   - c
