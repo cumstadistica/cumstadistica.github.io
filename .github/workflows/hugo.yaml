@@ -52,7 +52,7 @@ jobs:
         uses: go-task/setup-task@v2
 
       - name: Install Dart Sass
-        uses: sass/dart-sass@v1
+        run: npm install --global sass
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
