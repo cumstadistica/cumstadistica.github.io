@@ -10,9 +10,7 @@ tags:
 
 {{< figure src="/images/general/vomita-resbala.gif" alt="Vomita y se resbala" caption="Vomita y se resbala" >}}
 
-
 {{< figure src="/images/general/crimen-y-castigo.gif" alt="Crimen y castigo" caption="Crimen y Castigo" >}}
-
 
 ## GIFs primigenios
 

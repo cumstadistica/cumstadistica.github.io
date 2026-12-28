@@ -5,3 +5,5 @@ emoji: "📚"
 ---
 
 {{< calc-mean >}}
+
+- [Ciclo Ruso Literario](/tags/ciclo-ruso)

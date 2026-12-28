@@ -8,10 +8,12 @@ tags:
   - "historia"
   - "pizza"
   - "paco"
-  - dinos
+  - "dinos"
+  - "comercial"
 ---
 
 ## Escena 1: El piso de J, C y U
+
 *La cámara recorre un piso caótico. Una mesa llena de restos de pizza prosciutto (cortesía de J), una estantería llena de literatura rusa pachamamesca (gracias a U), y un rincón con un tablero lleno de diagramas maquiavélicos de C. De fondo, suena "Dancing Queen" de ABBA, porque J insiste en que es la mejor canción de la historia.*
 
 ### J *(tirado en el sofá, comiendo galletas Dinosaurus)*:

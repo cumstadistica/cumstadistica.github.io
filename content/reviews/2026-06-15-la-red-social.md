@@ -6,7 +6,6 @@ tags:
     - facebook
     - mark zuckerberg
 ---
-«».
 
 {{< quote text="I got Zuckerberged, man" author="j" />}}
 
