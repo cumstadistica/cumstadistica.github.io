@@ -19,6 +19,14 @@ def main() -> int:
         elif path.is_file():
             sources.append(path)
 
+    repo_root_result = subprocess.run(
+        ["git", "rev-parse", "--show-toplevel"],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    repo_root = Path(repo_root_result.stdout.strip()).resolve()
+
     for source in sources:
         destination = source.with_suffix(".webp")
         print(f"Converting {source} to WebP...")
@@ -30,7 +38,17 @@ def main() -> int:
             check=True,
         )
         subprocess.run(["git", "add", str(destination)], check=True)
-        subprocess.run(["git", "rm", "--force", "--quiet", str(source)], check=True)
+        repo_source = source.resolve().relative_to(repo_root)
+        tracked = subprocess.run(
+            ["git", "ls-files", "--error-unmatch", "--", str(repo_source)],
+            capture_output=True,
+        )
+        if tracked.returncode == 0:
+            subprocess.run(
+                ["git", "rm", "--force", "--quiet", "--", str(repo_source)], check=True
+            )
+        else:
+            source.unlink()
 
     return 0
 

@@ -10,3 +10,5 @@ draft: false
 Me parece impresionante que según mi galería, Fonseca es una de las personas más importantes de mi vida.
 
 ![fonseca galeria](/meme/fonseca-galeria.webp)
+
+{{< video src="/meme/fonseca_slideshow.mp4" >}}
