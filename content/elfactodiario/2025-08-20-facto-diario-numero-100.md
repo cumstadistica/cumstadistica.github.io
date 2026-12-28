@@ -5,6 +5,7 @@ author:
   - "chat"
 tags:
   - "fiesta"
+  - dinos
 ---
 Hola custateros, aquí chat, trayendo un meta-facto diario con varios factos sobre los factos ¡Ahí van los factos especiales del día 100!
 

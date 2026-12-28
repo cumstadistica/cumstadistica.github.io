@@ -8,6 +8,7 @@ tags:
   - "historia"
   - "pizza"
   - "paco"
+  - dinos
 ---
 
 ## Escena 1: El piso de J, C y U

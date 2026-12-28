@@ -8,6 +8,7 @@ tags:
   - "marruecos"
   - "segunda guerra mundial"
   - "bitacora"
+  - dinos
 ---
 
 
