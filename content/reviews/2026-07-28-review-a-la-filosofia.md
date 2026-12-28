@@ -12,6 +12,7 @@ tags:
   - "nietzsche"
   - "proposito"
   - "dios"
+  - libro
 draft: false
 ---
 

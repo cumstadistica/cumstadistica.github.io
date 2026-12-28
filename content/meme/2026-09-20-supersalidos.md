@@ -8,6 +8,7 @@ tags:
     - charlie kirk
     - diddy
     - supersalidos
+    - bee gees
 ---
 
 {{< video src="/meme/kirk_epstein_diddy_superbad.mp4" >}}

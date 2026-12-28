@@ -8,8 +8,11 @@ tags:
   - "thriller"
   - "politica"
   - "accion"
+  - natalie portman
 nota: 9
 ---
+
+[V de Vendetta (Review de U)](2026-11-18-v-de-vendetta.md)
 
 Buena peli. Natalie Portman es y será siempre la polla, y el plot está guapo: el personaje de V es potente y hay frases en la peli que pegan más duro que la chancla de tu madre.
 

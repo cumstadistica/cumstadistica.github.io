@@ -5,6 +5,7 @@ author:
   - "c"
 tags:
   - "musicote"
+  - bee gees
 ---
 
 No se puede cargar más facha, ole ahí el NE555 🕺🕺🕺

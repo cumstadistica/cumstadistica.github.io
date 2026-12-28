@@ -19,3 +19,5 @@ tags:
 {{< conversation text="A quien juzgan?" author="j" />}}
 
 {{< conversation text="A Maricarmen" author="sesa" />}}
+
+![pedro sanchez maricarmen](/meme/maricarmen-pedro-sanchez.webp)
