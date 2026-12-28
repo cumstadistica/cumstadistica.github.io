@@ -5,12 +5,24 @@ author:
   - "c"
   - "j"
 tags:
-  - "phil-collins"
+  - "phil collins"
+  - "comercial"
+  - "bee gees"
 build:
   list: never
   render: always
   publishResources: true
 ---
+
+{{< conversation text=`Madre mía cumstateros,
+
+Voy en el coche al aeropuerto de Sevilla, mi pa pone la radio.
+
+Suena primero "Take on me", luego "Dancing Queen" y después "The Winner takes it all".
+
+Yo pensando, macho, q buena emisora, esto sí que es música 🚬🚬👏👏
+
+Realmente era el CusaMix Comercial Vol.1, jajajajJk` author=c />}}
 
 [playlist.m3u](/playlists/cusamix-comercial-vol1.m3u)
 
