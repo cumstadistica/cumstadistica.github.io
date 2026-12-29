@@ -13,7 +13,7 @@
     {{- end -}}
     {{- $details := dict 
         "name" ($catPage.Title | default ($name | humanize | title)) 
-        "description" ($catPage.Params.description)
+        "description" ($catPage.Description)
         "slug" ($name | urlize)
         "count" (len $taxonomy) 
         "url" (printf "/categories/%s/" ($name | urlize) | absURL)
