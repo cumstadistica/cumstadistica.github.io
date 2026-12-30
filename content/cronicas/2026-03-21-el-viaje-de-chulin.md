@@ -7,6 +7,9 @@ tags:
   - "españa"
   - "loco"
   - "tren"
+  - "reventado"
+  - "maria"
+  - "niño"
 ---
 
 ## Antecedentes

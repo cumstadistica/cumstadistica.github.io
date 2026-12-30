@@ -14,6 +14,7 @@ tags:
   - "españa"
   - "okei"
   - "dios"
+  - reventado
 ---
 
 ## Un día en la vida de J

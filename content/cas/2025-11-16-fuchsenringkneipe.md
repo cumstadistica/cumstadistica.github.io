@@ -5,6 +5,7 @@ author:
   - "c"
 tags:
   - "verbindung"
+  - reventado
 ---
 
 Tras 2 meses vivendo en una [fraternidad alemana](https://makaria.org), el pasado fin de semana tuve la oportunidad de representarla en un evento de las fraternidades de mi ciudad. Fue mi primera vez llevando el traje que veis en la imagen y la verdad es que fue una experiencia increíble.
