@@ -5,6 +5,7 @@ author: u
 tags:
     - facebook
     - mark zuckerberg
+nota: 7.5
 ---
 
 {{< quote text="I got Zuckerberged, man" author="j" />}}
