@@ -10,8 +10,8 @@ El símbolo de ondas es el canal de suscripción de Cumstadística. Sirve para r
 
 <div class="subscribe-box">
   <p class="subscribe-box__label">Canal oficial</p>
-  <strong>https://cumstadistica.es/index.xml</strong>
-  <button type="button" onclick="navigator.clipboard.writeText('https://cumstadistica.es/index.xml'); this.textContent='¡Enlace copiado!';">Copiar enlace de suscripción</button>
+  <strong>https://cumstadistica.github.io/index.xml</strong>
+  <button type="button" onclick="navigator.clipboard.writeText('https://cumstadistica.github.io/index.xml'); this.textContent='¡Enlace copiado!';">Copiar enlace de suscripción</button>
   <p>Añádelo a la aplicación de noticias o lector RSS que prefieras.</p>
 </div>
 
