@@ -10,6 +10,7 @@ tags:
   - "maestro"
   - "comida"
   - "troleo"
+  - bayreuth
 ---
 
 ## Capítulo 0
